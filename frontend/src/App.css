@@ -1,0 +1,112 @@
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #001f3f 0%, #000000 100%);
+  padding: 20px;
+  font-family: 'Source Code Pro', 'Courier New', monospace;
+}
+
+.app-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+  padding: 30px 20px;
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  margin: 0 0 10px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.app-header p {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.tabs-wrapper {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.auth-right {
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.auth-page {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.back-link {
+  background: transparent;
+  border: none;
+  color: white;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.tab-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 50px;
+  background: white;
+  color: #667eea;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tab-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tab-button.active {
+  background: #001f3f;
+  color: white;
+}
+
+.tab-content {
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.app-footer {
+  text-align: center;
+  color: white;
+  opacity: 0.8;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .app-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .tab-content {
+    padding: 20px;
+  }
+}
